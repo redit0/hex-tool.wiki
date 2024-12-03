@@ -1,6 +1,7 @@
-Welcome to the hex wiki!
+# HEX
+Hex is a utility/tool for the game Grey Hack by Loading Home.  This is a personal project that I'm working on for fun, and to see what kind of functionality I can build into my own tool.
 
-Globally Available Objects
+### Globally Available Objects
 
 **`func:`** Collection of helper functions used by the tool
 
