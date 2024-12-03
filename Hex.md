@@ -3,6 +3,8 @@ Hex is a utility/tool for the game Grey Hack by Loading Home.  This is a persona
 
 ### Globally Available Objects
 
+**`const:`** Collection of constants used throughout the tool
+
 **`func:`** Collection of helper functions used by the tool
 
 **`tools:`** Collection of tools, or user-accessible functionality
